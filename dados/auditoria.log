@@ -1,0 +1,10 @@
+[2026-11-24 23:26:47] usuario=VISITANTE | acao=RELATO_PENDENTE | registro_id=PE-018 | detalhes=Nome=boa viagem
+[2026-11-24 23:28:20] usuario=admin | acao=APROVAR | registro_id=PE-018 | detalhes=Status alterado para oficial
+[2026-11-24 23:47:29] usuario=VISITANTE | acao=RELATO_PENDENTE | registro_id=PE-019 | detalhes=Nome=boa viagem
+[2026-11-24 23:48:09] usuario=admin | acao=APROVAR | registro_id=PE-019 | detalhes=Status alterado para oficial
+[2026-12-01 19:51:53] usuario=admin | acao=REMOVER_AVALIACAO | registro_id=1 | detalhes=Alvo=especie:Tubarão-tigre, Nota=5
+[2026-12-01 19:52:17] usuario=admin | acao=REMOVER_AVALIACAO | registro_id=1 | detalhes=Alvo=especie:Tubarão-tigre, Nota=5
+[2026-12-01 19:54:36] usuario=admin | acao=REMOVER_ARTIGO | registro_id=1 | detalhes=Titulo=Bull shark in Recife
+[2026-12-01 20:11:09] usuario=VISITANTE | acao=RELATO_PENDENTE | registro_id=PE-001 | detalhes=Nome=Praia Teste
+[2026-12-02 20:46:00] usuario=admin | acao=REMOVER_AVALIACAO | registro_id=1 | detalhes=Alvo=especie:Tubarão-limão, Nota=4
+[2026-12-02 20:46:17] usuario=admin | acao=REMOVER_ARTIGO | registro_id=18 | detalhes=Titulo=EITA!: prevenção na palma da mão por meio de um jogo sério sobre incidentes com 
